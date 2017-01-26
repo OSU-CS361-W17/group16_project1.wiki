@@ -1,13 +1,21 @@
 Welcome to the group16_project1 wiki!
 
 Place ship function Card:
+
 As a user I want to be able to place all of my ships onto the board, so that the program will be able to know where ships are.
+
 Conversation:
+
 -All of the ships must be placed (submarine, destroyer, cruiser, battleship, and aircraft carrier)
+
 -Ships should be their correct length
+
 -They cannot overlap each other
+
 -Ships must be placed either vertically or horizontally
+
 Confirmation:
+
 -Returns error message when the user attempts to place a ship out of bounds or overlapping another ship.
 		-Returns confirmation message when ship is placed in a valid spot.
 		-Message tells the user what ships they have left to place.
