@@ -7,6 +7,7 @@
                 -They cannot overlap each other
                 -Ships must be placed either vertically or horizontally
                 -Ships must be placed within the board
+                -Disable out of bond shots
          ## Confirmation:
                 -Returns error message when the user attempts to place a ship out of bounds or overlapping another ship.
                 -Returns confirmation message when ship is placed in a valid spot.
