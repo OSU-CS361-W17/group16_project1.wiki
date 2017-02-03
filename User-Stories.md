@@ -6,9 +6,8 @@
                 -Ships should be their correct length
                 -They cannot overlap each other
                 -Ships must be placed either vertically or horizontally
-                -Ships must be placed within the board
          ## Confirmation:
-                -Returns error message when the user attempts to place a ship out of bounds or overlapping another ship.
+                -Returns error message when the user attempts to place a ship overlapping another ship.
                 -Returns confirmation message when ship is placed in a valid spot.
                 -Message tells the user what ships they have left to place.
                 -Game doesn’t start until all ships are placed
@@ -23,7 +22,6 @@
                 -Mark as ‘hit’ or ‘miss’
                 -Bot return fire (dumbfire / smartfire)
                 -Submit results of salvo
-                -Disable out of bond shots
          ## Confirmation:
                 -Report coordinates of fire location
                 -Report current round hit or miss
@@ -44,10 +42,10 @@
 
 # “Battleship Model” Card:
 
-        As a creator I want to have a battleship class so that I can quickly access the characteristics of each ship type.
+        As a creator I want to have a battleship class, so that I can get access between front-end and back-end.
         ## Conversation:
                 -Record ship placements
-                -Record hits each ship has been taken
+                -Update hits each ship has been taken
                 -Have ship information(name, length)
         ## Confirmation:
                 -Have the right ship placements
