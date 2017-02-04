@@ -29,15 +29,15 @@
 
 # “New model” Card:
 
-        As a user I want to have a scoreboard so that I can remember how many hits I still need to get, and which ship have been sunk. 
+        As a user I want to have a new model so that I can play a new game without risk of overlap from previous iterations.
         ## Conversation:
-                -Record and show hits and misses
-                -Show the ship name once it`s taken down
-                -Record and show hits you have been taken
+                -Create NewModel class to store ship stats
+                -Have NewModel() in main return a JSON string of stats
+                -Have get/set functions for group functions
         ## Confirmation:
-                -Show hits and misses
-                -Have the correct number of hits and misses
-                -Show the ship name
+                -Test default starting location for ships
+                -Test to prevent JSON string from being null
+                -Test 'get' functions for returning correct values
 
 
 # “Battleship Model” Card:
